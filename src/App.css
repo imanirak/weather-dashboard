@@ -1,42 +1,43 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* App.css */
+
+/* Toolbar container */
+.weather-appbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px; /* dashboard height */
+  padding: 0 32px;
+  z-index: 1201;
+  background-color: var(--appbar-bg);
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Weather icon */
+.weather-icon {
+  display: flex;
+  align-items: center;
+  font-size: 36px;
+  margin-right: 8px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Search bar */
+.weather-search {
+  border-radius: 16px;
+  width: 300px;
+  background-color: var(--search-bg);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Light/dark mode toggle spacing */
+.theme-toggle {
+  margin-left: 16px;
 }
 
-.card {
-  padding: 2em;
+/* CSS Variables for light/dark mode */
+:root {
+  --appbar-bg: #ffffff;
+  --search-bg: rgba(255, 255, 255, 0.9);
 }
 
-.read-the-docs {
-  color: #888;
+[data-theme="dark"] {
+  --appbar-bg: #121212;
+  --search-bg: rgba(0, 0, 0, 0.7);
 }
