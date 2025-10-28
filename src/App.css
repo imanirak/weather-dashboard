@@ -1,17 +1,13 @@
-/* App.css */
-
-/* Toolbar container */
 .weather-appbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 64px; /* dashboard height */
+  min-height: 64px; 
   padding: 0 32px;
   z-index: 1201;
   background-color: var(--appbar-bg);
 }
 
-/* Weather icon */
 .weather-icon {
   display: flex;
   align-items: center;
@@ -19,19 +15,17 @@
   margin-right: 8px;
 }
 
-/* Search bar */
 .weather-search {
   border-radius: 16px;
   width: 300px;
   background-color: var(--search-bg);
 }
 
-/* Light/dark mode toggle spacing */
+
 .theme-toggle {
   margin-left: 16px;
 }
 
-/* CSS Variables for light/dark mode */
 :root {
   --appbar-bg: #ffffff;
   --search-bg: rgba(255, 255, 255, 0.9);
